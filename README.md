@@ -1,12 +1,12 @@
 # Pitch Pop!
 
+<a href="https://webiw.github.io/pitchpop/" target="_blank" rel="nofollow noopener"><strong>▶ Play Pitch Pop! in your browser</strong></a>
+
 Sing your way through eight rings. Your voice controls how high the ball flies.
 
-![Pitch Pop! A winged yellow ball follows a dotted path through colorful rings.](preview.png)
+<a href="https://webiw.github.io/pitchpop/" target="_blank" rel="nofollow noopener"><img src="preview.png" alt="Play Pitch Pop! Fly a winged yellow ball through colorful rings."></a>
 
-## Play
-
-Download the repository, unzip it and open `index.html` in your browser. The game runs offline with no build step.
+## How to play
 
 1. Select **Start singing** and allow microphone access.
 2. Hold a comfortable low note. That becomes your **Do**, so leave room to sing an octave higher.
@@ -16,7 +16,9 @@ The yellow arc shows the time left. Tap the speaker beside the note to hear it. 
 
 Choose **Watch demo** to hear the scale first. With **Play without mic**, drag up or down or use the arrow keys. Press **Esc** to pause or resume.
 
-## Microphone access
+## Playing offline
+
+Download the repository, unzip it and open `index.html` in your browser. The game runs offline with no build step.
 
 Pitch Pop! processes audio in your browser. It never saves or uploads your voice. Your best score stays in the browser.
 
